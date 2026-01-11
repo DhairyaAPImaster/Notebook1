@@ -1,0 +1,98 @@
+[
+  {
+    "id": "n1",
+    "title": "Welcome",
+    "content": "Welcome to the demo. See [[Graph Basics]], [[Wikilinks]], and [[Project Atlas]].",
+    "folder": "General",
+    "created": "2026-01-10T09:00:00.000Z",
+    "modified": "2026-01-11T09:00:00.000Z"
+  },
+  {
+    "id": "n2",
+    "title": "Graph Basics",
+    "content": "This shows how notes connect using [[Wikilinks]]. Also see [[Research Notes]].",
+    "folder": "General",
+    "created": "2026-01-10T09:10:00.000Z",
+    "modified": "2026-01-11T09:10:00.000Z"
+  },
+  {
+    "id": "n3",
+    "title": "Wikilinks",
+    "content": "Use [[Graph Basics]] to understand. Try linking [[Tasks]] and [[Missing Note]].",
+    "folder": "General",
+    "created": "2026-01-10T09:20:00.000Z",
+    "modified": "2026-01-11T09:20:00.000Z"
+  },
+  {
+    "id": "n4",
+    "title": "Project Atlas",
+    "content": "Project index linking [[Design Spec]] and [[Publish Plan]].",
+    "folder": "Projects",
+    "created": "2026-01-10T09:30:00.000Z",
+    "modified": "2026-01-11T09:30:00.000Z"
+  },
+  {
+    "id": "n5",
+    "title": "Design Spec",
+    "content": "Specs for Atlas; backlinks to [[Project Atlas]] and tasks in [[Tasks]].",
+    "folder": "Projects",
+    "created": "2026-01-10T09:40:00.000Z",
+    "modified": "2026-01-11T09:40:00.000Z"
+  },
+  {
+    "id": "n6",
+    "title": "Daily 2026-01-11",
+    "content": "Today's work: check [[Tasks]]; recap [[Meeting Notes]].",
+    "folder": "Daily",
+    "created": "2026-01-11T08:00:00.000Z",
+    "modified": "2026-01-11T08:30:00.000Z"
+  },
+  {
+    "id": "n7",
+    "title": "Research Notes",
+    "content": "Findings relate to [[Project Atlas]] and ideas in [[Ideas]].",
+    "folder": "Projects",
+    "created": "2026-01-10T10:00:00.000Z",
+    "modified": "2026-01-11T10:00:00.000Z"
+  },
+  {
+    "id": "n8",
+    "title": "Tasks",
+    "content": "Todo: finalize [[Design Spec]] for [[Project Atlas]].",
+    "folder": "General",
+    "created": "2026-01-10T10:30:00.000Z",
+    "modified": "2026-01-11T10:30:00.000Z"
+  },
+  {
+    "id": "n9",
+    "title": "Meeting Notes",
+    "content": "Discussed approach with references to [[Research Notes]].",
+    "folder": "Archive",
+    "created": "2026-01-09T16:00:00.000Z",
+    "modified": "2026-01-11T11:00:00.000Z"
+  },
+  {
+    "id": "n10",
+    "title": "Publish Plan",
+    "content": "Steps to publish; start from [[Welcome]].",
+    "folder": "Projects",
+    "created": "2026-01-10T11:00:00.000Z",
+    "modified": "2026-01-11T11:30:00.000Z"
+  },
+  {
+    "id": "n11",
+    "title": "Ideas",
+    "content": "Brainstorm from [[Welcome]] and techniques in [[Wikilinks]].",
+    "folder": "General",
+    "created": "2026-01-10T12:00:00.000Z",
+    "modified": "2026-01-11T12:00:00.000Z"
+  },
+  {
+    "id": "n12",
+    "title": "Unlinked Placeholder",
+    "content": "No links here.",
+    "folder": "Imported",
+    "created": "2026-01-08T12:00:00.000Z",
+    "modified": "2026-01-11T12:30:00.000Z"
+  }
+]
